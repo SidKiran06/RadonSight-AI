@@ -1,0 +1,2 @@
+# RadonReady AI website
+Static website using existing municipality estimates, not a new model. Upload index.html, data.json and boundaries.geojson to a GitHub repository and import into Vercel as a static project (framework Other, no build command). For local preview run `python -m http.server 8000` in this folder and open http://localhost:8000. The website does not estimate individual household risk or adjust predictions based on foundation type. Map uses simplified municipal boundaries. 
